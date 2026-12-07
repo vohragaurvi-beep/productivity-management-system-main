@@ -1,0 +1,30 @@
+==========================================
+       PRODUCTIVITY MANAGEMENT SYSTEM
+==========================================
+Choose: 6 (Productivity report)
+
+PRODUCTIVITY REPORT
+======================================
+Total tasks          : 7
+Completed            : 3
+In progress          : 1
+Pending              : 3
+Completion rate      : 42.9%
+Overdue unfinished   : 1
+
+Tasks by category:
+  Academic           3
+  Personal           2
+  Project            2
+
+Insights:
+  - You have completed 3 of 7 tasks (43% overall).
+  - Your largest task category is Academic (3 task(s)).
+  - 1 unfinished task(s) are past their due date.
+
+Choose: 7 (Generate charts)
+Charts saved by the app as PNG files in outputs/ when Pandas and Matplotlib are installed.
+Sample SVG chart previews are included in outputs/.
+
+Choose: 8 (Exit)
+Your records are saved. Goodbye!

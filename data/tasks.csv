@@ -1,0 +1,8 @@
+id,title,description,category,priority,due_date,status,created_at,completed_at
+S001,Complete Python assignment,Finish functions and submit the lab work,Academic,High,2026-12-10,Completed,2026-12-01T09:00:00,2026-12-03T16:30:00
+S002,Prepare for Maths test,Revise calculus and solve practice questions,Academic,High,2026-12-05,Pending,2026-12-02T10:00:00,
+S003,Complete ML project,Prepare the model evaluation section,Project,Medium,2026-12-14,In Progress,2026-12-02T11:00:00,
+S004,Read a book,Read one chapter,Personal,Low,2026-12-16,Pending,2026-12-03T19:00:00,
+S005,Revise SQL,Practice joins and aggregate queries,Academic,Medium,2026-12-11,Completed,2026-12-03T08:00:00,2026-12-05T18:00:00
+S006,Create project slides,Prepare capstone presentation,Project,High,2026-12-18,Pending,2026-12-04T12:00:00,
+S007,Organize study notes,Sort notes by subject,Personal,Low,2026-12-19,Completed,2026-12-04T17:00:00,2026-12-06T08:30:00
